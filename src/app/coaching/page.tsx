@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -57,9 +58,19 @@ const Coaching = () => {
       </Link>
 
       <header className="flex flex-col gap-6">
-        <h1 className="font-serif text-4xl md:text-5xl text-balance">
-          Let&apos;s talk.
-        </h1>
+        <div className="flex items-center gap-5 md:gap-6">
+          <Image
+            src="/alex.jpg"
+            alt="Alexander Cheney smiling by the ocean"
+            width={112}
+            height={112}
+            priority
+            className="h-24 w-24 shrink-0 rounded-full object-cover ring-1 ring-stone-200 md:h-28 md:w-28"
+          />
+          <h1 className="font-serif text-4xl md:text-5xl text-balance">
+            Let&apos;s talk.
+          </h1>
+        </div>
         <div className="flex flex-col gap-4 font-serif text-lg leading-relaxed text-stone-700">
           <p>
             I&apos;ve always ended up helping people figure things out.

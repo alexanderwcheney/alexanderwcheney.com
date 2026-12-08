@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Coaching · Alexander W Cheney",
@@ -50,13 +49,6 @@ const sections = [
 const Coaching = () => {
   return (
     <main className="mx-auto flex min-h-screen max-w-2xl flex-col gap-12 px-6 py-16">
-      <Link
-        href="/"
-        className="text-sm text-stone-500 transition-colors hover:text-amber-700"
-      >
-        ← branches of life
-      </Link>
-
       <header className="flex flex-col gap-6">
         <div className="flex items-center gap-5 md:gap-6">
           <Image

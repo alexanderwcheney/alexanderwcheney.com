@@ -1,3 +1,6 @@
+// Retired coaching page, kept out of routing by the _ prefix. Restore by moving
+// it back to src/app/coaching/page.tsx.
+
 import type { Metadata } from "next";
 import Image from "next/image";
 

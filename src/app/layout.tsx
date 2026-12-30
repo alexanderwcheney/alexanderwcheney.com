@@ -10,8 +10,7 @@ const newsreader = Newsreader({
 
 export const metadata: Metadata = {
   title: "Alexander W Cheney",
-  description:
-    "One-on-one coaching for transitions, inner work, and finding your edge.",
+  description: "welcome to my branches of life",
 };
 
 interface RootLayoutProps {
